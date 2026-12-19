@@ -1,0 +1,42 @@
+.memberCard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin:0 auto;max-width:1050px;background:white;box-shadow:0 18px 54px #28135009}
+.memberVisual{position:relative;overflow:hidden;isolation:isolate;background:#1a1031;color:white;min-height:392px;display:flex;align-items:flex-end;padding:clamp(28px,3.2vw,46px)}
+.memberVisual img,.memberVisual:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:83% 45%;z-index:-2}
+.memberVisual:after{content:'';background:linear-gradient(180deg,transparent 30%,#0d05216b 52%,#0d0521f2 88%);z-index:-1}
+.memberVisual h2{font-size:clamp(1.75rem,2.5vw,2.7rem);line-height:1.1;margin-bottom:14px}
+.memberVisual p{color:#f4effe;line-height:1.5}
+.memberContent{padding:clamp(24px,3.7vw,56px);justify-content:center;overflow-wrap:anywhere}
+.memberContent h2{font-size:clamp(1.63rem,2.3vw,2.1rem)}
+.memberContent .stack{gap:16px}
+.memberContent .btn{width:100%}
+.memberContent a:not(.btn),.membershipLink{color:#5f28cf;font-weight:650}
+.memberContent a:not(.btn):hover{text-decoration:underline}
+.memberContent .error{color:#a3213d;font-size:.95rem;line-height:1.45}
+.memberContent .error:empty{display:none}
+.memberContent small{display:block}
+.memberContent .textBtn{justify-content:center;align-self:center}
+.memberContent label>input[readonly]{background:var(--soft);color:#525063}
+.memberContent .checkbox{font-size:.925rem}
+.memberNav.active{color:var(--purple)}
+.memberNav.active svg{stroke-width:2.2}
+.memberSummary{padding:22px;background:var(--soft);border-radius:16px;overflow-wrap:anywhere}
+.memberSummary h2{font-size:1.75rem;margin-bottom:6px}
+.memberSummary .textBtn{align-self:center}
+.memberSummary a{min-height:40px}
+.memberContent .row>a{flex:1}
+@media(max-width:800px){
+ .memberCard{grid-template-columns:1fr;max-width:540px}
+ .memberVisual{min-height:195px;padding:24px}
+ .memberVisual img{object-position:70% 50%}
+ .memberVisual:after{background:linear-gradient(90deg,#100824fa,#100824cb 46%,#10082411 90%)}
+ .memberVisual>div{max-width:70%}
+ .memberVisual h2{font-size:1.5rem}
+ .memberVisual p{font-size:.95rem}
+ .memberContent{padding:24px;gap:17px}
+}
+@media(max-width:460px){
+ .memberVisual{min-height:146px;padding:20px}
+ .memberVisual h2{font-size:1.3rem;line-height:1.15;margin-bottom:6px}
+ .memberContent{padding:21px}
+ .memberContent .btn{padding-inline:12px}
+ .memberSummary .textBtn{font-size:.95rem}
+}
